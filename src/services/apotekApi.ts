@@ -127,7 +127,7 @@ class ApotekSecureClient {
     const trimmed = String(nextUrl || '').trim();
     if (!isValidGasEndpoint(trimmed)) {
       throw new Error(
-        'URL endpoint harus berupa HTTPS Google Apps Script yang valid (https://script.google.com/macros/s/.../exec).',
+        'https://script.google.com/macros/s/AKfycbwhMTDZyTNyL2nIDni9_Hw2C1gM6bIB9hMvBLBtdRaknINJkLtc2TqpkoHot1dcJquyUg/exec',
       );
     }
     this.endpoint = trimmed;
